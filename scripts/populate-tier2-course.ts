@@ -47,7 +47,7 @@ const PHASES: SeedPhase[] = [
           {
             title: "Our Pre-Made Products (Blueprints Overview)",
             description:
-              "A complete walkthrough of every pre-made blueprint we offer — what each one does, who it's for, and how to position it to clients.\n\nAccess it here: https://docs.google.com/document/d/1suIG5X-3SSnNkHMUIrqgPDWOYZbgeWF-EDmWTSFKjlQ/edit?usp=sharing",
+              "A complete walkthrough of every pre-made blueprint we offer, what each one does, who it's for, and how to position it to clients.\n\nAccess it here: https://docs.google.com/document/d/1pFcluGBQo41xfvLArjrmMobYlCSuu9vggx53TSr8tAc/edit?tab=t.0",
           },
           {
             title: "Custom Deals vs Blueprints",
@@ -123,7 +123,7 @@ const PHASES: SeedPhase[] = [
             title: "How We Helped a Waste Removal Company Get +100 New Reviews & #1 Google Ranking",
             type: "RESOURCE",
             externalUrl:
-              "https://docs.google.com/document/d/1mFjlEu9xqESnNyrfPNqhfFdS9z8mar-M8jPpAhyI1Za/edit?usp=sharing",
+              "https://docs.google.com/document/d/1mHjlEu9xqE5nNyrfPNqhfFdS9z8mar-MBjPpAhyI1Zs/edit?usp=sharing",
             description: "Access this case study via the link.",
           },
           {
@@ -140,7 +140,7 @@ const PHASES: SeedPhase[] = [
             title: "Case Studies by Industry",
             type: "RESOURCE",
             externalUrl:
-              "https://docs.google.com/document/d/1mFjlEu9xqESnNyrfPNqhfFdS9z8mar-M8jPpAhyI1Za/edit?usp=sharing",
+              "https://docs.google.com/document/d/1mHjlEu9xqE5nNyrfPNqhfFdS9z8mar-MBjPpAhyI1Zs/edit?usp=sharing",
             description: "Access our case studies filtered by industry.",
           },
         ],
@@ -261,7 +261,7 @@ const PHASES: SeedPhase[] = [
           {
             title: "Closing Framework (Discovery → Close)",
             description:
-              "The full process for moving from a discovery conversation into a confident close, including how to recap challenges and position the solution.\n\nAccess the document here: https://docs.google.com/document/d/19skymtgxuDEXacPPJtCL85cPnXNY_gtDDRu1RstbUU4/edit?usp=sharing",
+              "The full process for moving from a discovery conversation into a confident close, including how to recap challenges and position the solution.\n\nAccess the document here: https://docs.google.com/document/d/19skymtgxuOEXacPPJtCL85cPnXNY_gtDDRu1RrdbUU4/edit?usp=sharing",
           },
           {
             title: "How to Price & Sell High-Ticket Automations",

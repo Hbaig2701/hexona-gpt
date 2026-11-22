@@ -35,10 +35,10 @@ export const VAULT_CATEGORIES: VaultCategory[] = [
   {
     heading: "Home Improvement and Handyman",
     items: [
-      { name: "Home Improvement and Handyman", emoji: "🔨", snapshotUrl: `${A}a2zVXu2JXRbdpwOvkYI%209`, websitePromptUrl: null },
-      { name: "Stamping", emoji: "🧱", snapshotUrl: `${A}Cw1MJL7vGEaE4ITN9Yj%209`, websitePromptUrl: null },
+      { name: "Home Improvement and Handyman", emoji: "🔨", snapshotUrl: `${A}a2zVXu2JXRbdpwOvkYI9`, websitePromptUrl: null },
+      { name: "Stamping", emoji: "🧱", snapshotUrl: `${A}Cw1MJL7vGEaE4ITN9Yj9`, websitePromptUrl: null },
       { name: "Lifting / Leveling", emoji: "🏗️", snapshotUrl: `${H}0soxtrr6yoq1oDFFcSaQ`, websitePromptUrl: null },
-      { name: "CDL Job Training", emoji: "🚛", snapshotUrl: `${A}ScyBXc6B4DkAaZRsufh%20f`, websitePromptUrl: null },
+      { name: "CDL Job Training", emoji: "🚛", snapshotUrl: `${A}ScyBXc6B4DkAaZRsufhf`, websitePromptUrl: null },
       { name: "Mobile Oil Change", emoji: "🛢️", snapshotUrl: `${A}TBig3BmKqRG1yrOV4Iq6`, websitePromptUrl: null },
       { name: "Vehicle Wrapping", emoji: "🚗", snapshotUrl: `${A}fhjKNwdWB9Plq6ryhzps`, websitePromptUrl: null },
       { name: "Motorcycle Repair", emoji: "🏍️", snapshotUrl: `${A}1Hpe65ogn4X6iPBnzZHO`, websitePromptUrl: null },
