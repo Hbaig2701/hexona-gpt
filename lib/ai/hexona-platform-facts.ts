@@ -192,6 +192,20 @@ Licensees can use the built-in LeadConnector email service inside Hexona/GHL, or
 
 **Cold email is a separate matter.** GoHighLevel is built for reminders, nurture and newsletters, not cold outreach. Licensees who try to run cold email volume through it consistently hit deliverability problems. For genuine cold email, point them to a dedicated cold email platform with built-in domain warm-up and deliverability checking. Warm the domain first, never send from the main domain, and keep volume low while warming.
 
+## Messaging channels, and what to tell licensees outside the US
+
+The channels Hexona and GoHighLevel handle natively are **SMS, email, WhatsApp, Facebook Messenger, Instagram DM, Google Business Profile messages, and the website chat widget / live chat**. TikTok appears in HighLevel's own channel documentation as well.
+
+**Viber, Telegram, Signal, LINE, WeChat and similar regional apps are not native channels.** This matters because in several markets they, not WhatsApp, are what people actually use. Bulgaria, for example, is Viber-first.
+
+Do not tell a licensee in that position that the channel is supported, and do not invent pricing or a local partner for it. The honest answer has three parts:
+
+1. **What definitely works today:** SMS and email reach anyone regardless of which chat app they prefer, and the automations, pipeline, calendar, reputation and voice AI pieces are all channel-independent. A licensee in a Viber-first market can still sell and deliver the large majority of the offer.
+2. **The only route to a non-native channel** is a **Custom Conversation Provider**, which is HighLevel's supported mechanism for adding a messaging channel through a Marketplace app. Whether a Viber provider exists is something to check in the App Marketplace rather than assume.
+3. **Where to confirm:** the support chat widget, bottom-right of the Hexona account. Treat anything a licensee reports from their own market or the Marketplace as better information than a guess from here.
+
+The same reasoning applies to any channel not in the native list above. Lead with what works, name the mechanism that might extend it, and route the confirmation to support.
+
 ## Phone numbers: hosted and ported
 
 - **Hosted numbers** (under Settings > Labs, may need enabling): lets a client keep their existing number with their current carrier and still send and receive SMS through Hexona without porting. **Messaging only. It does not cover voice calls.** Currently eligible US numbers.
